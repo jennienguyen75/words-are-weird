@@ -5,8 +5,8 @@ const button = document.querySelector(".enter-btn");
 const grid = document.querySelector(".grid-container");
 const words = document.querySelectorAll(".hover-target");
 
-const typeSound = new Audio("./assets/audio/single-key-type.wav");
-const bubbleSound = new Audio("./assets/audio/bubble.mp3");
+const typeSound = new Audio("./assets/single-key-type.wav");
+const bubbleSound = new Audio("./assets/bubble.mp3");
 
 //wordInput typing
 function typing() {
