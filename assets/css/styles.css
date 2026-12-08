@@ -4,7 +4,6 @@ body {
 	background-color: white;
 	color: black;
 	overflow: hidden;
-	dislay: flex;
 	font-family: Arial, sans-serif;
 }
 
@@ -12,7 +11,7 @@ h1 {
 	flex-shrink: 0;
 	font-size: 4em;
 	line-height: 80px;
-	height:80px;
+	height: 80px;
 	letter-spacing: 5px;
 	font-weight: bold;
 	font-family: 'Inter', sans-serif;
@@ -21,7 +20,7 @@ h1 {
 input[type="text"] {
 	width: 400px;
 	padding: 10px;
-	color:#ff5500;
+	color: #ff5500;
 	font-size: 1em;
 	font-family: 'Roboto Slab', monospace;
 	font-weight: 600;
@@ -46,26 +45,35 @@ input[type="text"]:focus {
 .grid-container {
 	display: grid;
 	align-items: center;
-	grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
-	gap: 1rem;
+	grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+	gap: .3rem;
 }
 
 p {
 	display: inline-block;
+	justify-self: center;
 	font-size: 2em;
 	line-height: 10px;
 	height: 10px;
-	align-items: center;
 	font-family: 'Roboto Condensed', sans-serif;
-	opacity: 0.3;
-	transform-origin: center center;
+	opacity: 0.25;
+	color: black;
+	cursor: default;
+	transition: 0.4s;
 }
 
-p:hover {
+/* neighboring selection */
+p.near {
+	opacity: 0.5;
+	color: #ff5500;
+	transform: translateY(-5px);
+}
+
+/* selected */
+p.center {
 	opacity: 1;
 	color: #ff5500;
 	font-family: 'Roboto Slab', monospace;
 	font-weight: bold;
-	cursor: default;
-	transform: translateY(-10px);
+	transform: translateY(-20px);
 }
